@@ -3,7 +3,7 @@
 New Fairy Ability (Pixilate). Still Contains the Original Generations 1-3 Pokemon.
 - Adds New "Plasma Type"
 4 Plasma Moves: (P/A/PP):
-Plasma Arrow (40/100/25),
+Plasma Arrow (40/,100/25),
 Drain Laser (50/90/15)
 (Gains 50% of the Damage Dealt),
 Plasma Pulse (70/-/15),
